@@ -6,14 +6,11 @@ driver:
   chef_version: unstable
 
 provisioner:
-  name: dokken_ci
-  product_name: cinc
-  chef_binary: /opt/cinc/bin/cinc-client
-  install_strategy: skip
-  cinc_omnibus_root: /opt/cinc
+  name: dokken
   root_path: /opt/kitchen
   sudo: false
   deprecations_as_errors: true
+  chef_license: accept-no-persist
 
 transport:
   name: dokken
